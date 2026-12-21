@@ -5,8 +5,8 @@ A first-year group coding assignment from DCU's Digital Business Tools module (S
 ## What the code does
 - Loads review data (star rating, helpfulness, total helpful votes received, verified purchase) from Excel with `readxl`
 - Checks the structure and summary statistics, and validates columns for missing or non-numeric values
-- Visualises the data with **ggplot2**: histograms of stars and helpful votes, scatter plots of stars against helpfulness, and a pie chart of verified vs unverified purchases
-- Fits **linear regression** models (`lm`) of helpfulness on stars and total helpful votes, then refits them with zero-helpfulness reviews filtered out
+- Visualises the data with ggplot2: histograms of stars and helpful votes, scatter plots of stars against helpfulness, and a pie chart of verified vs unverified purchases
+- Fits linear regression models (`lm`) of helpfulness on stars and total helpful votes, then refits them with zero-helpfulness reviews filtered out
 
 ## Files
 | File | Description |
